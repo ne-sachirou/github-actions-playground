@@ -20,4 +20,4 @@ lint-gha:
 	ghalint run
 
 lint-renovate:
-	npx --package renovate@45.31.0 -- renovate-config-validator --strict
+	npx --package renovate@45.32.5 -- renovate-config-validator --strict
